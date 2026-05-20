@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mykiwa | Shop&Art</title>
+
+
+    
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&display=swap" rel="stylesheet"> <!-- fuente desde google, es super faci en el cuaderno esta escrito 300 delgada-->
+   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet"><!--fuente solo para titulo-->
+   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant:ital,wght@0,300..700;1,300..700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet"><!--LINK PARA LETRAS DEBAJO DE IMAGENES-->
+
+
+
+   <!--ESTA ES LA FUENTE PARA EL MENU ARRIBA DE LA PAGINA -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant:ital,wght@0,300..700;1,300..700&family=Federo&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Imperial+Script&family=Lovers+Quarrel&family=Mea+Culpa&family=Monsieur+La+Doulaise&display=swap" rel="stylesheet">
+
+
+
+   
+<!--CON ESTA FUENTE ESTA EL LOGO DE LA ESQUINA ACTUALMENTE-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant:ital,wght@0,300..700;1,300..700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Imperial+Script&family=Lovers+Quarrel&family=Mea+Culpa&family=Monsieur+La+Doulaise&display=swap" rel="stylesheet">
+
+
+ 
+
+
+  <!-- Font Awesome 6 Free -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+   
+   <link rel="stylesheet" href="styleprincipal.css"> <!--link con código de CSS-->
+
+    <!--FONT AWESOME PARA ICONOS SOCIALES PARA QUE SE VEAN REALES-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+        <!-- HEADER / MENÚ SUPERIOR -->
+<header class="header"> <!--Es una etiqueta semántica de HTML.Sirve para representar la parte superior de una página, contiene el logo y el menú.-->
+    <div class="logo">MyKiwa</div><!--<div> → Es una caja contenedora. class="logo" → Le da un nombre para poder modificarlo en CSS.MyKiwa → Es el texto visible.-->
+    <nav class="menu"><!--<nav> → Es una etiqueta semántica que significa "zona de navegación".class="menu" → Sirve para aplicar estilos específicos al menú.-->
+        <ul> <!--El <ul> que esté dentro de .menu será horizontal."-->
+            <li><a href="#">Home</a></li><!--li Significa "elemento de lista", Cada palabra del menú está dentro de un <li>..-->
+            <li><a href="#">Shop</a></li><!--a significa el enlace, href destino del enlace, home es el texto visible-->
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Colaboraciones</a></li>
+            <li><a href="#">Mylena</a></li>
+        </ul>
+    </nav>
+    <div class="header-right">
+
+        <!-- Login -->
+       
+        
+          <!-- Icono de la personita (solo decorativo) -->
+    <i class="fas fa-user"></i>
+    
+    <!-- Solo la palabra LOGIN es clicable -->
+    <a href="login.html" class="login-link">Login</a>
+
+
+        <!-- Carrito -->
+        <i class="fas fa-shopping-cart"></i>
+
+        
+    </div>
+</header>
+
+<!-- HERO CON IMAGEN DE FONDO -->
+<section class="hero">    <!-- section es la etiqueta que divide la página CLASS HERO es el nombre de la seccion y en donde se conecta con css para darle estilo-->
+    <div class="hero-box"><!--DIV es una caja contenedora para guardar elementos en este caso sera la caja blanca en cima de la imgane .hero-box conecta a css -->
+        <h1>MyKiwa</h1> <!-- H1 es el título principal de la página -->
+        <p><!-- P significa párrafo-->
+            Arte que nace del silencio y la mirada.  
+            Dibujamos lo que el corazón no puede decir con palabras.
+        </p>
+    </div>
+  </section>
+
+
+  <!-- SHOP COLLECTIONS -->
+<section class="collections">
+    <h2>SHOP COLLECTIONS</h2>
+
+    <div class="collection-grid">
+
+        <div class="collection-item">
+            <img src="css/print1.jpg" alt="Prints">
+            <a href="prints.html" class="overlay">IMPRESIONES</a><!--aqui debes agregar la pagina solo esta un ejemplo-->
+        </div>
+
+        <div class="collection-item">
+            <img src="css/arte1.jpg" alt="Photography">
+            <a href="photography.html" class="overlay">OLEO</a>
+        </div>
+
+        <div class="collection-item">
+            <img src="css/autoria1.jpg" alt="Originals">
+            <a href="originals.html" class="overlay">AUTORÍA</a>
+        </div>
+
+    </div>
+</section>
+
+
+<!--SECCION DE IMAGENES DESLIZANTES -->
+
+<!-- NEW IN SLIDER -->
+
+
+<section class="new-in">
+
+    <h2>NEW IN</h2>
+
+    <div class="slider-wrapper">
+
+        <button class="arrow left">&#10094;</button>
+        <div class="slider-container">
+
+        <div class="slider">
+
+            <!-- PRODUCTO 1 -->
+            <div class="product">
+                <a href="prodcuto1.html"><!--URL PARA ENLACE DE PAGINA DEL PRIMER PRODUCTO-->
+                <div class="image-box">
+
+                    <span class="badge">NEW</span> <!--AGREGANDO NEW EN LA ESQUINA DELCUARO-->
+
+                    <img src="css/imagen1.jpg" class="img-default">
+                    <img src="css/imagen2.jpg" class="img-hover">
+                </div>
+            </a>
+
+                 <p class="product-name">BODY OF AIR</p> <!--AGREGANDO PRECIOS Y NOMBRE-->
+                 <p class="product-price">From $40.00</p>
+            
+            </div>
+
+
+            <!-- PRODUCTO 2 -->
+            <div class="product">
+                <a href="prodcuto1.html"><!--URL PARA ENLACE DE PAGINA DEL PRIMER PRODUCTO-->
+                <div class="image-box">
+                    <span class="badge">NEW</span> <!--AGREGANDO NEW EN LA ESQUINA DELCUARO-->
+                    
+                    <img src="css/imagen3.jpg" class="img-default">
+                    <img src="css/imagen4.jpg" class="img-hover">
+                </div>
+            </a>
+
+            <p class="product-name">BODY OF AIR</p> <!--AGREGANDO PRECIOS Y NOMBRE-->
+                 <p class="product-price">From $40.00</p>
+            </div>
+
+
+
+            <!-- PRODUCTO 3 -->
+            <div class="product">
+                <a href="prodcuto1.html"><!--URL PARA ENLACE DE PAGINA DEL PRIMER PRODUCTO-->
+
+                <div class="image-box">
+                    <span class="badge">NEW</span> <!--AGREGANDO NEW EN LA ESQUINA DELCUARO-->
+                    <img src="css/imagen5.jpg" class="img-default">
+                    <img src="css/imagen6.jpg" class="img-hover">
+                </div>
+                </a>
+
+                <p class="product-name">BODY OF AIR</p> <!--AGREGANDO PRECIOS Y NOMBRE-->
+                 <p class="product-price">From $40.00</p>
+
+            </div>
+
+
+
+            <!-- PRODUCTO 4 -->
+            <div class="product">
+                 <a href="prodcuto1.html"><!--URL PARA ENLACE DE PAGINA DEL PRIMER PRODUCTO-->
+
+                <div class="image-box">
+                    <span class="badge">NEW</span> <!--AGREGANDO NEW EN LA ESQUINA DELCUARO-->
+                    <img src="css/imagen7.jpg" class="img-default">
+                    <img src="css/imagen8.jpg" class="img-hover">
+                </div>
+
+                </a>
+                     <p class="product-name">BODY OF AIR</p> <!--AGREGANDO PRECIOS Y NOMBRE-->
+                 <p class="product-price">From $40.00</p>
+
+            </div>
+
+
+
+             <!-- PRODUCTO 5 -->
+            <div class="product">
+                <a href="prodcuto1.html"><!--URL PARA ENLACE DE PAGINA DEL PRIMER PRODUCTO-->
+                <div class="image-box">
+
+                    <span class="badge">NEW</span> <!--AGREGANDO NEW EN LA ESQUINA DELCUARO-->
+                    <img src="css/imagen9.jpg" class="img-default">
+                    <img src="css/imagen10.jpg" class="img-hover">
+                </div>
+                </a>
+
+                <p class="product-name">BODY OF AIR</p> <!--AGREGANDO PRECIOS Y NOMBRE-->
+                 <p class="product-price">From $40.00</p>
+
+            </div>
+
+
+
+            <!-- PRODUCTO 6 -->
+            <div class="product">
+                <a href="prodcuto1.html"><!--URL PARA ENLACE DE PAGINA DEL PRIMER PRODUCTO-->
+                <div class="image-box">
+                    <span class="badge">NEW</span> <!--AGREGANDO NEW EN LA ESQUINA DELCUARO-->
+                    <img src="css/imagen11.jpg" class="img-default">
+                    <img src="css/imagen12.jpg" class="img-hover">
+                </div>
+                </a>
+
+                <p class="product-name">BODY OF AIR</p> <!--AGREGANDO PRECIOS Y NOMBRE-->
+                 <p class="product-price">From $40.00</p>
+            </div>
+
+
+
+            <!-- PRODUCTO 7 -->
+
+             <div class="product">
+                <a href="prodcuto1.html"><!--URL PARA ENLACE DE PAGINA DEL PRIMER PRODUCTO-->
+                <div class="image-box">
+                    <span class="badge">NEW</span> <!--AGREGANDO NEW EN LA ESQUINA DELCUARO-->
+                    <img src="css/imagen13.jpg" class="img-default">
+                    <img src="css/imagen14.jpg" class="img-hover">
+                </div>
+                </a>
+
+                <p class="product-name">BODY OF AIR</p> <!--AGREGANDO PRECIOS Y NOMBRE-->
+                 <p class="product-price">From $40.00</p>
+            </div>
+
+
+
+
+            <!-- PRODUCTO 8-->
+
+             <div class="product">
+                <a href="prodcuto1.html"><!--URL PARA ENLACE DE PAGINA DEL PRIMER PRODUCTO-->
+                <div class="image-box">
+                    <span class="badge">NEW</span> <!--AGREGANDO NEW EN LA ESQUINA DELCUARO-->
+                    <img src="css/imagen15.jpg" class="img-default">
+                    <img src="css/imagen16.jpg" class="img-hover">
+                </div>
+                </a>
+
+                <p class="product-name">BODY OF AIR</p> <!--AGREGANDO PRECIOS Y NOMBRE-->
+                 <p class="product-price">From $40.00</p>
+            </div>
+
+
+            <!-- PRODUCTO 9-->
+
+             <div class="product">
+                 <a href="prodcuto1.html"><!--URL PARA ENLACE DE PAGINA DEL PRIMER PRODUCTO-->               
+                <div class="image-box">
+                    <span class="badge">NEW</span> <!--AGREGANDO NEW EN LA ESQUINA DELCUARO-->
+
+                    <img src="css/imagen17.jpg" class="img-default">
+                    <img src="css/imagen18.jpg" class="img-hover">
+                </div>
+                </a>
+                <p class="product-name">BODY OF AIR</p> <!--AGREGANDO PRECIOS Y NOMBRE-->
+                 <p class="product-price">From $40.00</p>
+            </div>
+
+            <!-- AGREGA MÁS PRODUCTOS -->
+            <!-- puedes poner 8, 10, 12 si quieres -->
+
+        </div>
+        </div>
+
+        <button class="arrow right">&#10095;</button>
+
+    </div>
+
+</section>
+
+<!------------------------------ ARTISTA SECTION--------------------------------------- -->
+
+<section class="seccion-artista">
+
+    <div class="contenedor-artista">
+
+        <!-- --------------TEXTO ---------------->
+        <div class="mensaje-artista">
+            <h3>THE ARTIST</h3>
+            <p>
+                El arte indígena Mikiwa no es solo imagen, es memoria viva.
+                En cada trazo late la voz de los ancestros y en cada color respira la tierra.
+
+                Es identidad que resiste, es raíz que no se rompe, es espíritu que se transforma en belleza.
+                Mirarlo es recordar de dónde venimos; valorarlo es honrar lo que somos.
+            </p>
+
+            <a href="#" class="boton-read">READ MORE ></a>
+        </div>
+
+        <!-- IMAGEN -->
+        <div class="artista-imagen">
+            <img src="css/artista2.jpg" alt="Artist">
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!------------------------------ COLABORACION SECTION--------------------------------------- -->
+
+<section class="seccion-colab">
+
+    <div class="contenedor-colab">
+
+        <!-- IMAGEN -->
+        <div class="colab-imagen">
+            <img src="css/artista.jpg" alt="colaboracion">
+        </div>
+
+
+
+        <!-- --------------TEXTO ---------------->
+        <div class="colab-text">
+        
+            <a href="#" class="titulo-colab">COLABORACIÓN </a>
+        </div>
+
+        
+
+    </div>
+
+</section>
+
+
+
+
+
+<!------------------------------ COLABORACION SECTION--------------------------------------- -->
+
+<section class="seccion-logos">
+
+    <div class="contenedor-logos">
+
+        <h3 class="titulo-logos">AUSPICIANTES</h3>
+
+        <div class="grid-logos">
+
+            <img src="css/logo1.png" alt="Hadjuk">
+            <img src="css/logo2.png" alt="HADJUK">
+            <img src="css/logo3.png" alt="HADJUK">
+            <img src="css/logo4.png" alt="HADJUK">
+
+            <img src="css/logo5.png" alt="Hadjuk">
+            <img src="css/logo6.png" alt="HADJUK">
+            <img src="css/logo7.png" alt="HADJUK">
+            <img src="css/logo8.png" alt="HADJUK">
+
+            <img src="css/logo8.png" alt="Hadjuk">
+            <img src="css/logo7.png" alt="HADJUK">
+            <img src="css/logo1.png" alt="HADJUK">
+            <img src="css/logo2.png" alt="HADJUK">
+
+        </div>
+
+        <a href="#" class="btn-shop">CONOCÉLOS</a>
+
+    </div>
+
+</section>
+<!-----------------------------------SECCIÓN FOLLOW------------------------- -->
+<section class="follow-section">
+    <h2 class="titulo-follow">FOLLOW</h2>
+
+    <div class="follow-container">
+        <button class="follow-arrow follow-left">&#10094;</button>
+
+        <div class="follow-slider">
+
+    <div class="follow-item">
+        <img src="css/imagen1.jpg" class="follow-img">
+        <div class="overlay-follow">
+            <p>Colección Amazónica</p>
+        </div>
+    </div>
+
+    <div class="follow-item">
+        <img src="css/imagen2.jpg" class="follow-img">
+        <div class="overlay-follow">
+            <p>Colección Amazónica</p>
+        </div>
+    </div>
+
+    <div class="follow-item">
+        <img src="css/imagen3.jpg" class="follow-img">
+        <div class="overlay-follow">
+            <p>Colección Amazónica</p>
+        </div>
+    </div>
+
+    <div class="follow-item">
+        <img src="css/imagen4.jpg" class="follow-img">
+        <div class="overlay-follow">
+            <p>Colección Amazónica</p>
+        </div>
+    </div>
+
+    <div class="follow-item">
+        <img src="css/imagen5.jpg" class="follow-img">
+        <div class="overlay-follow">
+            <p>Colección Amazónica</p>
+        </div>
+    </div>
+
+</div>
+
+        <button class="follow-arrow follow-right">&#10095;</button>
+    </div>
+</section>
+<!-------------------------SECCIÓN modalDE CONTENIDO DE CADA CUADRO--------------------------->
+
+<div class="modal" id="followModal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+
+        <h3 id="modalTitle"></h3>
+        <p id="modalText"></p>
+
+        <div class="modal-gallery">
+            <img id="modalImg1" src="css/imagen13.jpg">
+            <img id="modalImg2" src="css/imagen11.jpg">
+        </div>
+    </div>
+</div>
+
+
+
+<!-------------------------SECCIÓN contacto--------------------------->
+
+
+<section class="contact-section">
+
+    <h2 class="contact-title">CONTACT</h2>
+
+    <p class="contact-info">
+        +593 99 999 9999 <br>
+        tuemail@email.com
+    </p>
+
+    <div class="social-icons">
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-pinterest-p"></i>
+    </div>
+
+    <form class="contact-form">
+        <div class="row">
+            <input type="text" placeholder="NAME">
+            <input type="email" placeholder="EMAIL">
+        </div>
+
+        <input type="text" placeholder="SUBJECT">
+        <textarea placeholder="TYPE YOUR MESSAGE HERE..."></textarea>
+
+        <button type="submit">SEND</button>
+    </form>
+
+</section>
+
+
+<!----------------------------SECCION DE INSCRIBICON-->
+
+<section class="brand-section">
+
+    <div class="brand-image"></div>
+
+    <h2 class="brand-name">Mikiwa</h2>
+    <p class="brand-subtitle">Arte by Mylena Grefa</p>
+
+    <div class="brand-social">
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-pinterest-p"></i>
+    </div>
+
+    <div class="brand-divider"></div>
+
+    <div class="brand-newsletter">
+        <input type="email" placeholder="Email address">
+        <button>Submit</button>
+    </div>
+
+</section>
+
+
+
+
+
+<!----------------------------SECCION FOOTER-->
+<!--   NO AGREGARE FOOTER                
+
+
+<footer class="main-footer">
+
+    <div class="footer-newsletter">
+        <h3>Sign Up</h3>
+        <p>Get access to new works, exclusive updates.</p>
+
+        <div class="footer-input">
+            <input type="email" placeholder="Email">
+            <button>SEND</button>
+        </div>
+    </div>
+
+    <div class="footer-links">
+
+        <div>
+            <h4>MENU</h4>
+            <p>Home</p>
+            <p>About</p>
+            <p>Privacy policy</p>
+        </div>
+
+        <div>
+            <h4>SHOP</h4>
+            <p>Photography</p>
+            <p>Prints</p>
+            <p>Commissions</p>
+        </div>
+
+        <div>
+            <h4>CONTACT</h4>
+            <p>+593 99 999 9999</p>
+            <p>tuemail@email.com</p>
+        </div>
+
+    </div>
+
+</footer>
+
+ -->
+
+
+
+
+
+
+
+
+
+</body>
+<script src="script.js"></script>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--
+<section class="new-in">
+
+    <h2>NEW IN</h2>
+
+    <div class="slider-container">
+
+        <button class="arrow left">&#10094;</button>
+
+        <div class="slider">
+            <div class="product"><img src="imagenes/1.jpg"></div>
+            <div class="product"><img src="imagenes/2.jpg"></div>
+            <div class="product"><img src="imagenes/3.jpg"></div>
+            <div class="product"><img src="imagenes/4.jpg"></div>
+            <div class="product"><img src="imagenes/5.jpg"></div>
+        </div>
+
+        <button class="arrow right">&#10095;</button>
+
+    </div>
+
+</section>
+
+
+-->
+
+
+

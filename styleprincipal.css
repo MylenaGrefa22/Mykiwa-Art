@@ -1,0 +1,963 @@
+
+*{ /* EL * siginfica para todos los elementos de la páginaTODOS los elementos del HTML SECTION, DIV,H1, P, HEADER,UL,LI*/
+    margin: 0; /* Es decir que quitara los espacios externos automaticamente El navegador normalmente le pone margen automático al <body> y a los <h1>.
+                    Esto elimina eso.*/
+                    
+    padding: 0;/*quita los espacios internos automáticos*/
+    box-sizing: border-box; /* Las listas <ul> tienen padding por defecto. ENTONCES esto hace que el tamaño incluya el padding y el borde*/
+/* Sin border-box, se haría más grande de lo esperado.
+Con border-box, el 60% incluye ese padding.*/
+}
+
+
+/*PONTE PILAS MYLENA DEBES HACER UN CAMBIO EN EL CUADRO BLANCO PARA QUE SE VEA MAS TRANSPARENTE SE VE FEO ASI*/
+
+/* HEADER Todo lo que esté en .header afecta esa parte.*/
+.header{
+    width: 100%; /*OCUPA EL ANCHO El header ocupa todo el ancho de la pantalla.*/
+    display: flex; /* ACTIVA EL FLEXBOX ES DECIR ORGANIZA EN FILA Eso organiza en fila sus hijos:MENU Y LOGO*/
+    justify-content: space-between; /* SEPARA EL LOGO A LA IZQUIERDA Y EL MENU A LA DERECHA Porque están dentro del header.*/
+    align-items: center; /*CENTRA VERTICALMENTE Centra verticalmente el logo y el menú dentro del header*/
+    padding: 20px 60px; /*ESPACIO INTERNO 20px arriba y abajo 60px izquierda y derecha*/
+    background: white; /*FONDO BLANCO Fondo blanco del menú superior.*/
+    position: fixed; /*SE QUEDA FIJO ARRIBA AL HACER EL SCROLL ES DECIR CUANDO MUEVAS EL MOUSE PELADA*/
+    top: 0; /*PEGADO ARRIBA Lo pega exactamente arriba a la izquierda.*/
+    left: 0;/*PEGADO ARRIBA A LA IZQUIERDA Lo pega exactamente arriba a la izquierda.*/
+    z-index: 1000;/*LE PONE ENCIMA DE OTROS ELEMENTOS Hace que el header esté encima del hero.
+                Sin esto, la imagen podría taparlo.*/
+    
+}
+
+/*------------------------------------------------------------------------*/
+/* Header right (carrito + login) */
+.header-right {
+    position: absolute;
+    right: 60px;
+    display: flex;
+    align-items: center;
+    gap: 20px; /* espacio entre carrito y login */
+}
+
+/* Carrito */
+.header-right i {
+    font-size: 20px;
+    cursor: pointer;
+    color: black;
+    transition: 0.3s;
+}
+
+.header-right i:hover {
+    color: gray;
+}
+
+.header-right i:hover {
+    color: gray;
+}
+
+
+
+
+/* Botón Login */
+
+
+
+/*------------------------------------------------------------------------*/
+/* El enlace LOGIN */
+.login-link {
+    text-decoration: none; /* quita subrayado */
+    font-family:  "Federo", sans-serif;
+    font-size: 14px;
+    color: black;
+    transition: 0.3s;
+}
+
+
+
+/*----------------------------------------------izquierda ---------------------------------*/
+/* Contenedor izquierdo */
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+
+/*LOGO TITULO*/
+
+.logo{
+    font-family: "Lovers Quarrel", cursive;/* ESTILO FUENTE DEL TEXTO MYKIWA*/
+    font-size: 48px; /*TAMAÑO DEL TEXTO Tamaño del logo.*/
+    letter-spacing: 2px; /*ESPACIO ENTRE LETRAS*/
+   
+}
+
+/*MENU ESTILO*/
+
+.menu ul{ /*APLICA A LA LISTA DEL MENU*/
+    display: flex; /*LE PONE HORIZONTAL Hace que los <li> estén en fila horizontal.*/
+    list-style: none; /*LE QUITA PUNTOS Quita los puntos de la lista. */
+    gap: 40px; /*ESPACIO ENTRE PALABRAS Deja espacio entre: Home | Shop | About | Contact*/
+}
+
+
+
+/*ESTIO DE LOS ENCLACES Aplica estilo a los <a> dentro de .menu*/
+
+/* Menú */
+.menu {
+    flex: 1; /* toma todo el espacio disponible entre izquierda y derecha */
+    display: flex;
+    justify-content: center; /* centra el menú */
+}
+
+
+
+
+.menu a{ 
+    text-decoration: none; /*QUITA SUBRAYADO Quita el subrayado azul.*/
+    color: black; /*Cambia el color a negro.*/
+    font-family:  "Federo", sans-serif;/*FUENTE  ELEGANTE Cambia la fuente del menú. */
+    font-size: 16px; /*TAMAÑO DE FUENTE Tamaño del texto del menú.*/
+}
+
+
+
+/* HERO SECCION GRANDE PRINCIPAL  Todo lo que esté en .hero afecta esa sección.*/
+.hero{
+    height: 100vh; /*OCUPA TODA LA PANTALLA*/
+    background-image: url('css/fondosuperior1.jpg'); /* DIRECCION DE LA IMAGEN */
+    background-size: cover; /*HACE QUE LA IMAGEN CUBRA TODO EL ESPACIO Hace que la imagen cubra todo el espacio sin deformarse.*/
+    background-position: center;/*Centra la imagen */
+    display: flex; /*Activa Flexbox. Centra el contenido interno:*/
+    justify-content: center;/* Centra horizontalmente el cuadro blanco. Centra el contenido interno:*/
+    align-items: center;/* Centra verticalmente. Centra el contenido interno:*/
+    margin-top: 80px; /* Deja espacio por el menú fijo. Deja espacio porque el header es fijo. Sin esto, el hero quedaría tapado.*/
+}
+
+
+
+
+/* CUADRO BLANCO Caja blanca encima de la imagen.Hace que sea una caja blanca encima de la imagen. */
+.hero-box{
+   
+    padding: 80px;/* Espacio interno grande. Mucho espacio interno para que el texto respire.*/
+    width: 60%;/*Ocupa 60% del ancho. Ocupa el 60% del ancho del hero. */
+    max-width: 1900px;/* Máximo 800px.unque la pantalla sea muy grande, no crecerá más de 800px.*/
+    text-align: center;/* Centra texto.Centra el texto dentro del cuadro.*/
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);/*Agrega sombra elegante. Agrega sombra elegante para que el cuadro resalte sobre la imagen. */
+     background: rgba(255, 255, 255, 0.8); /* Blanco transparente */
+     backdrop-filter: blur(8px);/*UN TERMINADO PREMIUM EN EL TONO BLANCO DE FONDO DEL CUADRO*/
+}
+
+
+/*titulo de MIKIWA QUE ESTA DENTRO DE LA CAJA BLANCA*/
+.hero-box h1{  /* .hero-box hace referencia al <div class="hero-box">*/
+    font-family: 'Bebas Neue', sans-serif; /*“Aplica este estilo de fuente al h1 que esté dentro de hero-box” */
+    font-size: 60px; /* Hace el texto grande Hace que "MyKiwa" se vea como título principal grande*/
+    margin-bottom: 20px; /*Agrega espacio debajo del título Crea separación entre el <h1> y el <p>*/
+}
+
+
+/*FRASE DE NTRO DE LA CAJA BLANCA */
+.hero-box p{ /*FRASE QUE ESTA EN LA CAJEA BLANCA */
+    font-family: 'Cormorant Garamond', serif;/* Aplica este estilo al párrafo ES DECIR A LA FRASE que esté dentro de hero-box*/
+    font-size: 25px;/*Tamaño del texto del párrafo */
+    line-height: 1.6;/* Controla el espacio entre líneas Hace que el texto respire y no se vea apretado.*/
+}
+
+
+
+
+
+/*----------------------------------------------------------------------------------------------------*/
+
+
+/* SECTION COLLECTIONS */
+
+.collections{
+    padding: 100px 60px;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+.collections h2{
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 25px;
+    letter-spacing: 3px;
+    margin-bottom: 50px;
+}
+
+/* GRID DE 3 IMAGENES */
+
+.collection-grid{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+/* CADA IMAGEN */
+
+.collection-item{
+    position: relative;
+    width: 30%;
+    overflow: hidden;
+}
+
+.collection-item img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+/* RECTANGULO ENCIMA de las 3 imagenes tercera seccion imagenes  */
+
+.overlay{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    background: white;
+    padding: 15px 40px;
+    text-decoration: none;
+    color: black;
+    font-family: 'Bebas Neue', sans-serif;  
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+
+
+
+
+
+
+/*------------------slider-------------------------------*/
+
+/* NEW IN SECTION */
+.new-in{
+    padding: 100px 60px;
+    text-align: center;
+    
+}
+
+
+.new-in h2{
+    font-family: 'Bebas Neue', sans-serif; /* Cambia el tipo de letra */
+    font-size: 25px; /* Tamaño del texto */
+    letter-spacing: 4px; /* Espacio entre letras */
+}
+
+
+
+.slider a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.slider-wrapper{
+    display: flex;
+    align-items: center;
+    
+}
+
+.slider-container{
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+}
+
+.slider{
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+
+    /*width: max-content; /* Le dice al flex que el ancho real es el de todos los productos juntos */
+}
+    
+   
+
+
+.product{
+    flex: 0 0 20%;
+    padding: 10px;
+    text-align: center;
+}
+
+/* CAJA DE IMAGEN */
+.image-box{
+    position: relative;
+    width: 100%; /*ancho de la imagen*/
+    height: 500px; /*mas alto*/
+    overflow: hidden;
+}
+
+
+/* ETIQUETA NEW */
+.badge{
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: black;
+    color:white;
+    font-size: 10px;
+    padding: 6px 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    z-index: 10;
+}
+
+/* TEXTO PRODUCTO */
+.product-name{
+    margin-top: 18px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 500;
+     font-family: "Federo", sans-serif; /* Moderna limpia */}
+
+.product-price{
+    font-size: 12px;
+    color: gray;
+    margin-top: 5px;
+    font-family: "Federo", sans-serif; 
+    
+}
+
+
+
+
+/* IMAGENES */
+.image-box img{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: opacity 0.4s ease;
+}
+
+/* IMAGEN NORMAL */
+.img-default{
+    opacity: 1;
+}
+
+/* IMAGEN HOVER OCULTA */
+.img-hover{
+    opacity: 0;
+}
+
+/* CUANDO PASA EL MOUSE */
+.image-box:hover .img-default{
+    opacity: 0;
+}
+
+.image-box:hover .img-hover{
+    opacity: 1;
+}
+
+/* FLECHAS */
+.arrow{
+    
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 10;
+    font-size: 24px;
+    opacity: 0.6;
+    transition: 0.3s;
+}
+
+
+
+.left{ 
+    left: 0;
+
+}
+
+
+.right{ 
+    right: 0; 
+}
+
+
+
+
+/* SECCION DEL ARTISTA O AGREA ALGO MÁS PUEDES MODIFICAR AQUI MYLE  */
+
+.seccion-artista{
+    padding: 0px 10px;/*en esta parte puedes arreglar el fondo gris solo de esta seccion haciendo que la imagen este más cerca al borde o igual a la imagen*/
+    background: #f8f8f8;
+    
+    
+}
+
+.contenedor-artista{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+     max-width: 1600px;   /* controla qué tan ancho puede ser desde el borde de la pantalla */
+    margin: 0 auto;      /* lo centra en la pantalla */
+}
+
+.mensaje-artista{
+    width: 50%;
+    text-align: left;
+}
+   
+    
+
+
+.mensaje-artista h3{
+    font-family:  "Federo", sans-serif;
+    font-size: 20px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+   
+}
+
+.mensaje-artista p{
+    font-family:  "Federo", sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    color: #555;
+    text-align: justify;
+    
+}
+
+.boton-read{
+    text-decoration: none; /*quita la linea azul del enlace*/
+    font-size: 14px;/**/
+    font-family:  "Federo", sans-serif;
+    letter-spacing: 2px;/*separa las letras*/
+    color: black;
+   /* border: 1px solid black;  */  /* Borde negro del rectangulo en este caso no quiero que se vea el borde */  
+    padding: 10px 20px;         /* Espacio interno (forma del rectángulo) */
+    display: inline-block;      /* secomporta como botnon Permite que padding y fondo funcionen bien */
+    transition: all 0.3s ease;  /* Animación suave */
+}
+    
+.boton-read:hover{ /*seccion para dar animación al botno */
+    background: black;   /* Fondo negro */
+    color: white;        /* Texto blanco */
+}   
+
+
+.artista-imagen{
+    width: 60%;
+}
+
+.artista-imagen img{
+    width: 115%;/*se modifica el ancho de la imagen*/
+    height: 850px; /*aqui se cambia el altura de la imgaen*/
+    object-fit: cover;
+    
+}
+
+
+
+
+
+
+
+
+/* --------------------------SECCION COLABORACIÓN  */
+
+.seccion-colab{
+    padding: 0px 10px;/*en esta parte puedes arreglar el fon grissolo de esta seccion haciendo que la imagen este más cerca al borde o igual a la imagen*/
+    background: #f8f8f8;
+    
+    
+}
+
+.contenedor-colab{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+     max-width: 1900px;   /* controla qué tan ancho puede ser desde el borde de la pantalla */
+    margin: 0 auto;      /* lo centra en la pantalla */
+}
+  
+
+
+.colab-text{
+   
+    width: 60%;
+    display: flex;
+    align-items: center; /* solo vertical */
+    
+
+ /*text-align: center;
+    margin-bottom: 60px;
+    font-size: 14px;
+    letter-spacing: 4px;
+    font-family: 'Cormorant Garamond', serif;*/
+}
+
+.titulo-colab{
+    text-decoration: none;   /* quita línea azul */
+    font-size: 25px;
+    letter-spacing: 4px;
+    font-family: 'Bebas Neue', sans-serif;
+    color: black;
+    margin-left: 200px; /* LA PALBRA COLABORACIÓN aquí la mueves */
+    
+}
+
+
+
+   /* text-decoration: none; /*quita la linea azul del enlace*/
+    /*font-size: 12px;*//**/
+    /*letter-spacing: 2px;*//*separa las letras*/
+   /* color: black;*/
+   /* border: 1px solid black;  */  /* Borde negro del rectangulo en este caso no quiero que se vea el borde */  
+    /*padding: 10px 20px; */       /* Espacio interno (forma del rectángulo) */
+   /* display: inline-block;   */   /* secomporta como botnon Permite que padding y fondo funcionen bien */
+  /*  transition: all 0.3s ease; */ /* Animación suave */
+    /*text-align: center;*/
+
+    
+.titulo-colab:hover{ /*seccion para dar animación al botno */
+    background: black;   /* Fondo negro */
+    color: white;        /* Texto blanco */
+}   
+
+
+.colab-imagen{
+    width: 40.3%;
+}
+
+.colab-imagen img{
+    width: 125%;/*se modifica el ancho de la imagen*/
+    height: 850px; /*aqui se cambia el altura de la imgaen*/
+    object-fit: cover;
+    
+}
+
+
+
+
+/* ---------------- SECCION LOGOS ---------------- */
+
+.seccion-logos{
+   background: #ffffff;  /* blanco */
+    padding: 100px 20px;
+}
+
+.contenedor-logos{
+    max-width: 1400px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.titulo-logos{
+    font-size: 30px;
+    letter-spacing: 3px;
+    margin-bottom: 60px;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.grid-logos{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px 80px;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.grid-logos img{
+    max-width: 170px; /*cambia el tamaño de la imagen*/
+    margin: 0 auto;
+    
+    transition: 0.3s;
+}
+
+.grid-logos img:hover{
+    opacity: 150;
+}
+
+.btn-shop{
+    text-decoration: none;
+    font-size: 19px;
+    letter-spacing: 2px;
+    border: 1px solid black;
+    padding: 10px 25px;
+    color: black;
+    transition: 0.3s;
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+.btn-shop:hover{
+    background: black;
+    color: white;
+}
+
+/*--------------------------------------SECCION DE FOLLOW---------------------*/
+
+
+/* CONTENEDOR */
+.follow-container{
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    
+}
+
+.titulo-follow{
+    text-align: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 25px;
+    letter-spacing: 4px;
+    margin-bottom: 40px;
+}
+
+/* SLIDER*/
+.follow-slider{
+    display: flex;
+    will-change: transform;
+    transition: transform 0.3s ease;
+    
+}
+
+.follow-img{
+     width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+/* ITEM */
+.follow-item{
+    position: relative;
+    margin-right: 15px;
+      flex: 0 0 20%;   /*  5 imágenes visibles en toda la pantalla */
+}
+
+
+
+.follow-arrow{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    z-index: 5;
+}
+
+.follow-left{
+    left: 0;
+}
+
+.follow-right{
+    right: 0;
+}
+
+
+.follow-arrow:focus{
+    outline: none;
+    box-shadow: 0 0 0 2px #1e3a8a;
+    transition: 0.3s ease;
+  
+   /*cambia el borde de la flecha */
+}
+
+
+
+
+
+
+
+
+.overlay-follow{
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: 0.3s;
+    font-family: "Federo", sans-serif;
+}
+
+
+.follow-item:hover .overlay-follow{
+    opacity: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.modal{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.modal-content{
+    background: white;
+    padding: 40px;
+    width: 70%;
+    max-width: 800px;
+    position: relative;
+}
+
+.close{
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.modal-gallery{
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.modal-gallery img{
+    width: 50%;
+    height: 250px;
+    object-fit: cover;
+}
+
+
+.modal-content{
+    display: flex;
+    gap: 30px;
+}
+
+.modal-gallery{
+    flex-direction: column;
+}
+
+
+
+
+/*seccion contacto*/
+
+
+.contact-section{
+    background: #f5f5f5;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.contact-title{
+    font-family: 'Bebas Neue', sans-serif;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.contact-info{
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.social-icons{
+    margin-bottom: 30px;
+}
+
+.social-icons i{
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+.contact-form{
+    max-width: 600px;
+    margin: auto;
+}
+
+.contact-form .row{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid black;
+    background: transparent;
+}
+
+.contact-form textarea{
+    height: 120px;
+    resize: none;
+    margin-top: 15px;
+}
+
+.contact-form button{
+    margin-top: 20px;
+    padding: 12px;
+    width: 100%;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+
+/*----------SECCIÓN INSCRIPCIÓN-------*/
+
+
+.brand-section{
+    background: #f5f5f5;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.brand-image{
+    width: 800px;
+    height: 90px;
+    margin: auto;
+    background: url('css/imagen26.jpg') center/cover no-repeat;
+    margin-bottom: 30px;
+}
+
+.brand-name{
+    font-size: 28px;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+.brand-subtitle{
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.brand-social i{
+    margin: 0 8px;
+    cursor: pointer;
+}
+
+.brand-divider{
+    width: 1px;
+    height: 40px;
+    background: black;
+    margin: 30px auto;
+}
+
+.brand-newsletter{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.brand-newsletter input{
+    padding: 8px;
+    border: 1px solid black;
+    background: transparent;
+}
+
+.brand-newsletter button{
+    padding: 8px 15px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+
+
+/*----------SECCIÓN FOOTER-------*/
+
+/*IBA AGREGAR FOOTER PERO MEJOR NO ASI QUEDA*/
+/*
+.main-footer{
+    background: #f5f5f5;
+    padding: 80px 40px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-newsletter{
+    max-width: 300px;
+}
+
+.footer-input{
+    display: flex;
+    margin-top: 10px;
+}
+
+.footer-input input{
+    padding: 8px;
+    border: 1px solid black;
+    background: transparent;
+}
+
+.footer-input button{
+    padding: 8px 15px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.footer-links{
+    display: flex;
+    gap: 60px;
+}
+
+
+*/
+
+
+
+
+
+
+/*----------SECCIÓN MODAL PARA HACER CLIC EN LAS IMAGENES-------*/
+/*.modal{
+    display: none;  /* Oculto al inicio */
+  /*  position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6); /* Fondo oscuro transparente */
+  /*  justify-content: center;
+    align-items: center;
+}
+
+.modal-content{
+    background: white;
+    padding: 30px;
+    width: 60%;
+}
+
+.close{
+    float: right;
+    cursor: pointer;
+    font-size: 25px;
+}*/
