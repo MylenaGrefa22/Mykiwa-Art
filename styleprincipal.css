@@ -888,6 +888,174 @@ Con border-box, el 60% incluye ese padding.*/
 
 
 
+
+/* =========================
+   VISTA MOVIL O VISTA PARA EL TELEFÓNO
+========================= */
+
+@media (max-width: 768px){
+
+    /* HEADER */
+    .header{
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu ul{
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header-right{
+        position: static;
+    }
+
+    .logo{
+        font-size: 40px;
+    }
+
+    /* HERO */
+    .hero-box{
+        width: 90%;
+        padding: 40px 20px;
+    }
+
+    .hero-box h1{
+        font-size: 40px;
+    }
+
+    .hero-box p{
+        font-size: 18px;
+    }
+
+    /* COLLECTIONS */
+    .collection-grid{
+        flex-direction: column;
+    }
+
+    .collection-item{
+        width: 100%;
+    }
+
+    /* PRODUCTOS */
+    .product{
+        flex: 0 0 100%;
+    }
+
+    .image-box{
+        height: 400px;
+    }
+
+    /* ARTISTA */
+    .contenedor-artista{
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .mensaje-artista,
+    .artista-imagen{
+        width: 100%;
+    }
+
+    .artista-imagen img{
+        width: 100%;
+        height: auto;
+    }
+
+    /* COLABORACION */
+    .contenedor-colab{
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .colab-imagen,
+    .colab-text{
+        width: 100%;
+    }
+
+    .colab-imagen img{
+        width: 100%;
+        height: auto;
+    }
+
+    .titulo-colab{
+        margin-left: 0;
+        text-align: center;
+        width: 100%;
+    }
+
+    /* LOGOS */
+    .grid-logos{
+        grid-template-columns: repeat(2,1fr);
+        gap: 30px;
+    }
+
+    /* FOLLOW */
+    .follow-item{
+        flex: 0 0 100%;
+    }
+
+    /* MODAL */
+    .modal-content{
+        width: 95%;
+        flex-direction: column;
+    }
+
+    .modal-gallery img{
+        width: 100%;
+        height: auto;
+    }
+
+    /* CONTACTO */
+    .contact-form .row{
+        flex-direction: column;
+    }
+
+    /* NEWSLETTER */
+    .brand-newsletter{
+        flex-direction: column;
+    }
+
+    .brand-image{
+        width: 100%;
+        height: 70px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /*----------SECCIÓN FOOTER-------*/
 
 /*IBA AGREGAR FOOTER PERO MEJOR NO ASI QUEDA*/
