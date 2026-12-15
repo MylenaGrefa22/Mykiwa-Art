@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obra al Óleo | MyKiwa</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:wght@300;400&family=Federo&family=Lovers+Quarrel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styleprincipal.css">
+    <link rel="stylesheet" href="oleo.css">
+
+    <link rel="stylesheet" href="carrito.css"><!-- APARA QUE FUNCIONE EL AGREGAR AL -->
+
+
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">MyKiwa</div>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="prints.html">Shop</a></li>
+                <li><a href="index.html#artista">About</a></li>
+                <li><a href="index.html#contacto">Contact</a></li>
+                <li><a href="#">Colaboraciones</a></li>
+                <li><a href="#">Mylena</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <i class="fas fa-user"></i>
+            <a href="login.html" class="login-link">Login</a>
+            <i class="fas fa-shopping-cart"></i>
+        </div>
+    </header>
+
+    <main class="oleo-detail-page">
+        <div class="oleo-detail-layout">
+            <!-- Izquierda: foto grande, miniaturas y ficha técnica corta -->
+            <div class="oleo-gallery">
+                <div class="oleo-main-img">
+                    <img id="oleoMainImage" src="" alt="Obra al óleo">
+                </div>
+
+                <div class="oleo-thumbs" id="oleoThumbs"></div>
+
+                <div class="oleo-specs" id="oleoSpecs"></div>
+            </div>
+
+            <!-- Derecha: precio, botón (Add to cart / Out Of Stock) y 2 acordeones -->
+            <div class="oleo-info">
+                <h1 class="oleo-detail-title" id="oleoTitle"></h1>
+                <p class="oleo-detail-price" id="oleoPrice"></p>
+
+                <button type="button" class="oleo-action-btn" id="oleoActionBtn"></button>
+
+                <div class="oleo-accordion">
+                    <button type="button" class="oleo-acc-btn" data-target="detailsPanel">
+                        <span>Details</span>
+                        <span class="acc-symbol">+</span>
+                    </button>
+                    <div class="oleo-acc-panel" id="detailsPanel">
+                        <p id="oleoDetailsText"></p>
+                    </div>
+                </div>
+
+                <div class="oleo-accordion">
+                    <button type="button" class="oleo-acc-btn" data-target="aboutPanel">
+                        <span>About this piece</span>
+                        <span class="acc-symbol">+</span>
+                    </button>
+                    <div class="oleo-acc-panel" id="aboutPanel">
+                        <p id="oleoAboutText"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="oleo.js"></script>
+    <script src="carrito.js"></script><!-- APARA QUE FUNCIONE EL AGREGAR AL -->   
+</body>
+</html>

@@ -1,0 +1,213 @@
+/* Contenedor que envuelve al ícono del carrito para poder ponerle el numerito encima */
+.cart-icon-wrap {
+    position: relative; /* Permite posicionar el numerito (.cart-count) tomando este ícono como referencia */
+    display: inline-flex; /* Mantiene el ícono alineado en fila sin ocupar todo el ancho */
+    align-items: center; /* Centra verticalmente el ícono */
+    cursor: pointer; /* Cambia el mouse a una manito al pasar por encima */
+}
+
+/* El circulito negro con la cantidad de productos */
+.cart-count {
+    position: absolute; /* Lo saca del flujo normal para poder pegarlo en la esquina del ícono */
+    top: -8px; /* Lo sube 8 píxeles hacia arriba */
+    right: -10px; /* Lo corre 10 píxeles hacia la derecha */
+    background: black; /* Fondo negro del círculo */
+    color: white; /* Color blanco para el número */
+    font-family: "Federo", sans-serif; /* Misma fuente elegante de tu página */
+    font-size: 10px; /* Tamaño pequeño del número */
+    width: 17px; /* Ancho del círculo */
+    height: 17px; /* Alto del círculo (igual al ancho para que sea redondo) */
+    border-radius: 50%; /* Convierte el cuadrado en un círculo perfecto */
+    display: flex; /* Activa flexbox para centrar el número adentro */
+    align-items: center; /* Centra el número verticalmente */
+    justify-content: center; /* Centra el número horizontalmente */
+}
+
+/* Fondo oscuro semitransparente que aparece detrás del carrito abierto */
+.cart-overlay {
+    display: none; /* Empieza oculto para que no tape la página */
+    position: fixed; /* Se queda fijo cubriendo toda la pantalla aunque hagas scroll */
+    inset: 0; /* Lo estira a los 4 bordes (arriba, abajo, izquierda, derecha = 0) */
+    background: rgba(0, 0, 0, 0.45); /* Color negro con 45% de transparencia */
+    z-index: 4000; /* Lo pone por encima de todo el contenido de la página */
+}
+
+/* Cuando JS le agrega la clase "open", el fondo oscuro se vuelve visible */
+.cart-overlay.open {
+    display: block; /* Muestra el fondo oscuro */
+}
+
+/* Panel blanco lateral del carrito que sale desde la derecha */
+.cart-drawer {
+    position: fixed; /* Fijo a la ventana del navegador */
+    top: 0; /* Pegado arriba */
+    right: -400px; /* Empieza escondido 400px fuera de la pantalla a la derecha */
+    width: 380px; /* Ancho del carrito */
+    max-width: 92vw; /* En celulares muy pequeños no ocupa más del 92% de la pantalla */
+    height: 100vh; /* Ocupa el 100% del alto de la pantalla */
+    background: white; /* Fondo blanco */
+    z-index: 4100; /* Más arriba que el fondo oscuro (4000) para quedar encima de él */
+    display: flex; /* Organiza cabecera, lista y pie en columna */
+    flex-direction: column; /* Apila los elementos de arriba hacia abajo */
+    font-family: "Federo", sans-serif; /* Fuente del texto dentro del carrito */
+    box-shadow: -5px 0 25px rgba(0, 0, 0, 0.15); /* Sombra suave en el borde izquierdo */
+    transition: right 0.35s ease; /* Hace que entre y salga deslizándose suavemente */
+}
+
+/* Cuando JS le agrega la clase "open", el carrito se desliza hacia adentro */
+.cart-drawer.open {
+    right: 0; /* Lo pega al borde derecho visible de la pantalla */
+}
+
+/* Parte superior del carrito (título "TU CARRITO" y la X) */
+.cart-header {
+    display: flex; /* Pone el título y la X en la misma fila */
+    justify-content: space-between; /* Manda el título a la izquierda y la X a la derecha */
+    align-items: center; /* Los centra verticalmente */
+    padding: 20px 24px; /* Espacio interno arriba/abajo e izquierda/derecha */
+    border-bottom: 1px solid #eee; /* Línea gris clarita debajo de la cabecera */
+}
+
+/* Título "TU CARRITO" */
+.cart-header h3 {
+    font-family: "Bebas Neue", sans-serif; /* Fuente de títulos */
+    font-size: 22px; /* Tamaño del título */
+    letter-spacing: 2px; /* Espacio entre letras */
+    font-weight: 400; /* Grosor normal */
+}
+
+/* Botón X para cerrar el carrito */
+.cart-close {
+    background: none; /* Sin fondo gris de botón */
+    border: none; /* Sin borde */
+    font-size: 28px; /* Tamaño grande de la X */
+    cursor: pointer; /* Manito al pasar el mouse */
+    line-height: 1; /* Quita espacio vertical extra alrededor de la X */
+}
+
+/* Zona central donde se muestran los productos agregados */
+.cart-items {
+    flex: 1; /* Ocupa todo el espacio sobrante entre la cabecera y el pie */
+    overflow-y: auto; /* Si hay muchos productos, permite hacer scroll vertical solo aquí */
+    padding: 20px 24px; /* Espacio interno */
+}
+
+/* Mensaje cuando no hay nada en el carrito */
+.cart-empty {
+    text-align: center; /* Centra el texto */
+    color: #777; /* Color gris suave */
+    margin-top: 60px; /* Lo baja un poco */
+    font-size: 14px; /* Tamaño de letra */
+}
+
+/* Cada fila de producto dentro del carrito */
+.cart-item {
+    display: flex; /* Pone la foto a la izquierda y los datos a la derecha */
+    gap: 14px; /* Separación entre la foto y los datos */
+    padding-bottom: 18px; /* Espacio abajo antes de la línea divisoria */
+    margin-bottom: 18px; /* Espacio después de la línea divisoria */
+    border-bottom: 1px solid #f0f0f0; /* Línea separadora entre productos */
+}
+
+/* Miniatura de la foto del producto en el carrito */
+.cart-item img {
+    width: 70px; /* Ancho fijo de la fotito */
+    height: 85px; /* Alto fijo de la fotito */
+    object-fit: cover; /* Recorta la foto sin deformarla */
+    background: #f5f5f5; /* Fondo gris por si tarda en cargar */
+}
+
+/* Caja con el nombre, tamaño y botones de cada producto */
+.cart-item-info {
+    flex: 1; /* Ocupa todo el espacio restante al lado de la foto */
+}
+
+/* Nombre del cuadro en el carrito */
+.cart-item-title {
+    font-size: 13px; /* Tamaño de letra */
+    text-transform: uppercase; /* Pone el nombre en MAYÚSCULAS */
+    letter-spacing: 1px; /* Espacio entre letras */
+}
+
+/* Tamaño y precio unitario debajo del nombre */
+.cart-item-meta {
+    font-size: 11px; /* Letra pequeña */
+    color: #777; /* Color gris */
+    margin: 4px 0 8px; /* Espacio arriba (4px) y abajo (8px) */
+}
+
+/* Fila con los botones de cantidad (- 1 +) y el botón "Eliminar" */
+.cart-item-controls {
+    display: flex; /* Los pone en fila */
+    align-items: center; /* Los centra verticalmente */
+    justify-content: space-between; /* Cantidad a la izquierda, "Eliminar" a la derecha */
+}
+
+/* Cajita con borde que rodea a (- 1 +) */
+.cart-qty {
+    display: inline-flex; /* Pone -, el número y + pegados en fila */
+    align-items: center; /* Centra verticalmente */
+    border: 1px solid #ccc; /* Borde gris delgado */
+}
+
+/* Botones - y + de cantidad */
+.cart-qty button {
+    width: 24px; /* Ancho de cada botón */
+    height: 24px; /* Alto de cada botón */
+    border: none; /* Sin borde interno */
+    background: white; /* Fondo blanco */
+    cursor: pointer; /* Manito al pasar el mouse */
+}
+
+/* Número de cantidad en el medio */
+.cart-qty span {
+    padding: 0 8px; /* Espacio a los lados del número */
+    font-size: 12px; /* Tamaño del número */
+}
+
+/* Botón "Eliminar" */
+.cart-remove {
+    background: none; /* Sin fondo */
+    border: none; /* Sin borde */
+    color: #999; /* Gris claro */
+    font-size: 11px; /* Letra pequeña */
+    cursor: pointer; /* Manito */
+    text-decoration: underline; /* Subrayado para que parezca enlace */
+}
+
+/* Cambia "Eliminar" a negro al pasar el mouse */
+.cart-remove:hover {
+    color: black;
+}
+
+/* Parte inferior del carrito (Subtotal y botón Finalizar pedido) */
+.cart-footer {
+    padding: 20px 24px; /* Espacio interno */
+    border-top: 1px solid #eee; /* Línea gris arriba */
+}
+
+/* Fila con la palabra "Subtotal" y el total en dinero */
+.cart-subtotal {
+    display: flex; /* Pone texto y precio en fila */
+    justify-content: space-between; /* Uno a la izquierda y otro a la derecha */
+    font-size: 16px; /* Tamaño de letra */
+    margin-bottom: 15px; /* Espacio antes del botón negro */
+}
+
+/* Botón negro "Finalizar pedido" */
+.cart-checkout-btn {
+    width: 100%; /* Ocupa todo el ancho */
+    padding: 14px; /* Altura cómoda del botón */
+    background: black; /* Fondo negro */
+    color: white; /* Letra blanca */
+    border: none; /* Sin borde */
+    font-family: "Federo", sans-serif; /* Fuente */
+    font-size: 14px; /* Tamaño de letra */
+    letter-spacing: 1px; /* Espacio entre letras */
+    cursor: pointer; /* Manito */
+}
+
+/* Aclara un poquito el botón al pasar el mouse */
+.cart-checkout-btn:hover {
+    opacity: 0.85;
+}

@@ -12,6 +12,11 @@
 
     <link rel="stylesheet" href="styleprincipal.css"><!-- este es el encabezado para todas las páginas -->
     <link rel="stylesheet" href="prints.css"><!-- este es el encabezado para todas las páginas -->
+
+<!-- PARA EL BOYTON DEL CARRITO AGREGAR -->
+<link rel="stylesheet" href="carrito.css">
+
+
 </head><!-- este es el encabezado para todas las páginas -->
 <body><!-- este es el encabezado para todas las páginas -->
 
@@ -21,7 +26,7 @@
         <nav class="menu">
             <ul>
                 <li><a href="index.html">Inicio</a></li><!-- este es el encabezado para todas las páginas -->
-                <li><a href="prints.html">Comprar</a></li>
+                <li><a href="prints.html">Shop</a></li>
                 <li><a href="index.html#artista">About</a></li><!-- este es el encabezado para todas las páginas -->
                 <li><a href="index.html#contacto">Contacto</a></li>
                 <li><a href="#">Colaboraciones</a></li><!-- este es el encabezado para todas las páginas -->
@@ -54,7 +59,104 @@
         <!-- Aquí productos.js dibujará las tarjetas -->
         <div class="prints-grid" id="printsGrid"></div>
     </main>
+<!-- SECCIÓN CONTACT US -->
+    <section class="prints-contact-section">
+        <div class="prints-contact-box">
+            <div class="prints-contact-header">
+                <h2>Contact us</h2>
+                <div class="prints-contact-socials">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <form class="prints-contact-form" id="printsContactForm">
+                <div class="prints-form-row">
+                    <div class="prints-field">
+                        <label for="cFirst">First name *</label>
+                        <input type="text" id="cFirst" required>
+                    </div>
+                    <div class="prints-field">
+                        <label for="cLast">Last name</label>
+                        <input type="text" id="cLast">
+                    </div>
+                </div>
+
+                <div class="prints-field">
+                    <label for="cEmail">Email *</label>
+                    <input type="email" id="cEmail" required>
+                </div>
+
+                <div class="prints-field">
+                    <label for="cMsg">Write a message</label>
+                    <textarea id="cMsg"></textarea>
+                </div>
+
+                <div class="prints-form-bottom">
+                    <button type="submit" class="prints-submit-btn">Submit</button>
+                    <div class="prints-contact-datos">
+                        <p>+593 99 999 9999</p>
+                        <p>mylenarodriguez@gmail.com</p>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <form class="footer-newsletter-box" id="printsFooterNewsletter">
+                <label for="printsFooterEmail">Email</label>
+                <input type="email" id="printsFooterEmail" required>
+
+                <label class="footer-check">
+                    <input type="checkbox" required>
+                    <span>Sí, suscríbeme a tu boletín.</span>
+                </label>
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <div class="footer-columns">
+                <div>
+                    <h4>MAIN</h4>
+                    <a href="index.html">Home</a>
+                    <a href="index.html#artista">About</a>
+                    <a href="#">Colaboraciones</a>
+                    <a href="#">Política de devolución</a>
+                    <a href="#">Privacidad</a>
+                </div>
+
+                <div>
+                    <h4>SHOP</h4>
+                    <a href="oleo.html">Óleo</a>
+                    <a href="prints.html">Impresiones</a>
+                    <a href="autoria.html">Autoría</a>
+                </div>
+
+                <div>
+                    <h4>CONTACT</h4>
+                    <p>+593 99 999 9999</p>
+                    <p>mylenarodriguez@gmail.com</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
 
     <script src="productos.js"></script>
+    
+    
+    <script src="carrito.js"></script><!-- APARA QUE FUNCIONE EL AGREGAR AL -->
+
 </body>
 </html>                                   

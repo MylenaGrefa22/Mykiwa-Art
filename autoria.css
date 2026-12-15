@@ -1,0 +1,458 @@
+/* ========================
+   PÁGINA AUTORIA.HTML
+======================== */
+.autoria-page {
+    padding: 130px 40px 80px;
+    max-width: 1550px;
+    margin: 0 auto;
+    font-family: "Federo", sans-serif;
+}
+
+.autoria-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px 20px;
+}
+
+.autoria-card {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    text-align: center;
+}
+
+.autoria-img-box {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background: #f3f3f3;
+    overflow: hidden; /* Recorta la foto cuando se agranda */
+}
+
+.autoria-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease; /* Suavidad del zoom */
+}
+
+/* Al pasar el mouse, la imagen se hace más grande */
+.autoria-card:hover .autoria-img-box img {
+    transform: scale(1.08);
+}
+
+.autoria-badge-new {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: black;
+    color: white;
+    font-size: 11px;
+    padding: 4px 10px;
+    z-index: 2;
+    letter-spacing: 0.5px;
+}
+
+.autoria-card-title {
+    margin-top: 14px;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.autoria-card-price {
+    margin-top: 5px;
+    font-size: 12px;
+    color: #333;
+}
+
+/* ========================
+   PÁGINA AUTORIA-DETALLE.HTML
+======================== */
+.autoria-detail-page {
+    padding: 130px 40px 80px;
+    max-width: 1050px;
+    margin: 0 auto;
+    font-family: "Federo", sans-serif;
+}
+
+.autoria-detail-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.autoria-main-img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background: #f3f3f3;
+    overflow: hidden;
+}
+
+.autoria-main-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.autoria-thumbs {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.autoria-thumbs img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 1px solid transparent;
+    opacity: 0.7;
+    transition: 0.2s;
+}
+
+.autoria-thumbs img.active,
+.autoria-thumbs img:hover {
+    border-color: black;
+    opacity: 1;
+}
+
+.autoria-guarantees {
+    margin-top: 22px;
+    padding-left: 18px;
+    font-size: 12px;
+    line-height: 1.7;
+    color: #333;
+}
+
+.autoria-detail-price {
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+.autoria-label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.autoria-select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #999;
+    background: white;
+    font-family: "Federo", sans-serif;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.autoria-qty-box {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #999;
+    margin-bottom: 25px;
+}
+
+.autoria-qty-box button {
+    width: 34px;
+    height: 36px;
+    border: none;
+    background: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.autoria-qty-box input {
+    width: 40px;
+    height: 36px;
+    text-align: center;
+    border: none;
+    outline: none;
+    font-family: "Federo", sans-serif;
+}
+
+.autoria-btn-cart {
+    width: 100%;
+    padding: 14px;
+    background: black;
+    color: white;
+    border: none;
+    font-family: "Federo", sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.autoria-btn-cart:hover {
+    opacity: 0.85;
+}
+
+.autoria-accordion {
+    margin-top: 25px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.autoria-acc-btn {
+    width: 100%;
+    padding: 14px 0;
+    background: none;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    font-family: "Federo", sans-serif;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+}
+
+.autoria-acc-body {
+    display: none;
+    padding-bottom: 15px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.autoria-acc-body.open {
+    display: block;
+}
+
+/* ========================
+   RESPONSIVE MÓVIL
+======================== */
+@media (max-width: 950px) {
+    .autoria-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .autoria-detail-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .autoria-page,
+    .autoria-detail-page {
+        padding: 160px 20px 60px;
+    }
+    .autoria-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* ========================
+   RELATED PRODUCTS
+======================== */
+.related-section {
+    max-width: 1050px;
+    margin: 20px auto 80px;
+    padding: 0 40px;
+    text-align: center;
+    font-family: "Federo", sans-serif;
+}
+
+.related-title {
+    font-size: 24px;
+    font-weight: 300;
+    margin-bottom: 35px;
+    color: #333;
+}
+
+.related-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.related-arrow {
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: #666;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.related-arrow:hover {
+    color: black;
+}
+
+.related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+.related-card {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.related-img-box {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background: #f3f3f3;
+    overflow: hidden;
+}
+
+.related-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.related-card:hover .related-img-box img {
+    transform: scale(1.06);
+}
+
+.related-badge {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.55);
+    color: white;
+    font-size: 10px;
+    padding: 4px 10px;
+}
+
+.related-name {
+    margin-top: 12px;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.related-line {
+    width: 16px;
+    height: 1px;
+    background: #444;
+    margin: 7px auto;
+}
+
+.related-price {
+    font-size: 12px;
+    color: #333;
+}
+
+/* ========================
+   FOOTER
+======================== */
+.site-footer {
+    background: #f7f7f7;
+    padding: 60px 40px;
+    font-family: "Federo", sans-serif;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.footer-newsletter-box {
+    background: white;
+    padding: 25px;
+    width: 340px;
+    max-width: 100%;
+}
+
+.footer-newsletter-box label {
+    display: block;
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.footer-newsletter-box input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #999;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+.footer-check {
+    display: flex !important;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    margin-bottom: 18px !important;
+    cursor: pointer;
+}
+
+.footer-newsletter-box button {
+    width: 100%;
+    padding: 11px;
+    background: #222;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-family: "Federo", sans-serif;
+    font-size: 13px;
+}
+
+.footer-newsletter-box button:hover {
+    background: black;
+}
+
+.footer-columns {
+    display: flex;
+    gap: 70px;
+}
+
+.footer-columns h4 {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #777;
+    margin-bottom: 14px;
+    font-weight: 400;
+}
+
+.footer-columns a,
+.footer-columns p {
+    display: block;
+    text-decoration: none;
+    color: #333;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.footer-columns a:hover {
+    text-decoration: underline;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 14px;
+    margin-top: 10px;
+}
+
+.footer-socials a {
+    font-size: 15px;
+    color: black;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .related-grid {
+        grid-template-columns: 1fr;
+    }
+    .footer-container {
+        flex-direction: column;
+    }
+    .footer-columns {
+        flex-wrap: wrap;
+        gap: 35px;
+    }
+}

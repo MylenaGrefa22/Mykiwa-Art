@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Óleo | MyKiwa</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:wght@300;400&family=Federo&family=Lovers+Quarrel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styleprincipal.css">
+    <link rel="stylesheet" href="oleo.css">
+
+      <link rel="stylesheet" href="carrito.css"><!-- APARA QUE FUNCIONE EL AGREGAR AL -->
+
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">MyKiwa</div>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="prints.html">Shop</a></li>
+                <li><a href="index.html#artista">About</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+                <li><a href="#">Colaboraciones</a></li>
+                <li><a href="#">Mylena</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <i class="fas fa-user"></i>
+            <a href="login.html" class="login-link">Ingresar</a>
+            <i class="fas fa-shopping-cart"></i>
+        </div>
+    </header>
+
+    <main class="oleo-page">
+        <!-- Barra lateral izquierda: Filter by -->
+        <aside class="filter-sidebar">
+            <h2 class="filter-title">Filter by</h2>
+
+            <div class="filter-group">
+                <button type="button" class="filter-toggle" id="sizeFilterToggle">
+                    <span>SIZE</span>
+                    <span id="sizeFilterIcon">−</span>
+                </button>
+
+                <div class="filter-options" id="sizeFilterOptions">
+                    <label><input type="checkbox" value="A5" class="size-checkbox"> A5</label>
+                    <label><input type="checkbox" value="A4" class="size-checkbox"> A4</label>
+                    <label><input type="checkbox" value="A3" class="size-checkbox"> A3</label>
+                    <label><input type="checkbox" value="70 x 100 CM" class="size-checkbox"> 70 X 100 CM</label>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Cuadrícula de obras al óleo -->
+        <section class="oleo-grid" id="oleoGrid"></section>
+    </main>
+
+    <script src="oleo.js"></script>
+    <script src="carrito.js"></script><!-- APARA QUE FUNCIONE EL AGREGAR AL -->    
+</body>
+</html>

@@ -1,0 +1,178 @@
+/* Fondo y centrado de toda la pantalla de login */
+.login-page {
+    min-height: 100vh; /* Ocupa al menos toda la altura de la pantalla */
+    padding: 130px 20px 60px; /* Espacio arriba para que el header fijo no lo tape */
+    background: #f5f5f5; /* Gris muy suave como el resto de tu sitio */
+    display: flex; /* Activa flexbox para centrar la tarjeta */
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    font-family: "Federo", sans-serif; /* Fuente principal */
+}
+
+/* Tarjeta blanca central */
+.login-card {
+    background: white; /* Fondo blanco */
+    width: 100%; /* Se adapta en celulares */
+    max-width: 420px; /* En computadora no pasa de 420px */
+    padding: 40px 35px; /* Espacio interno cómodo */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Sombra suave elegante */
+}
+
+/* Fila con las dos pestañas arriba */
+.login-tabs {
+    display: flex; /* Pone los dos botones uno al lado del otro */
+    border-bottom: 1px solid #e5e5e5; /* Línea gris debajo */
+    margin-bottom: 30px; /* Separación antes del formulario */
+}
+
+/* Botones de pestaña (INGRESAR / CREAR CUENTA) */
+.tab-btn {
+    flex: 1; /* Cada pestaña ocupa exactamente la mitad (50%) */
+    padding: 12px; /* Altura del botón */
+    background: none; /* Sin fondo */
+    border: none; /* Sin borde */
+    border-bottom: 2px solid transparent; /* Línea inferior invisible por defecto */
+    font-family: "Bebas Neue", sans-serif; /* Fuente de títulos */
+    font-size: 18px; /* Tamaño del texto */
+    letter-spacing: 2px; /* Espacio entre letras */
+    color: #999; /* Gris cuando no está activa */
+    cursor: pointer; /* Manito al pasar el mouse */
+}
+
+/* Pestaña seleccionada */
+.tab-btn.active {
+    color: black; /* Texto negro */
+    border-bottom-color: black; /* Línea negra abajo para resaltar la pestaña activa */
+}
+
+/* Clase auxiliar para ocultar elementos */
+.hidden {
+    display: none !important;
+}
+
+/* Cada bloque de etiqueta + campo de texto */
+.auth-field {
+    margin-bottom: 22px;
+}
+
+.auth-field label {
+    display: block; /* Pone la etiqueta arriba del campo */
+    font-size: 12px; /* Letra pequeña */
+    color: #444; /* Gris oscuro */
+    margin-bottom: 8px; /* Espacio entre etiqueta e input */
+}
+
+.auth-field input {
+    width: 100%; /* Ocupa todo el ancho */
+    padding: 10px 0; /* Espacio vertical */
+    border: none; /* Quita la caja completa */
+    border-bottom: 1.5px solid #222; /* Deja solo una línea negra elegante abajo */
+    outline: none; /* Quita el borde azul al hacer clic */
+    font-family: "Federo", sans-serif;
+    font-size: 14px;
+    background: transparent;
+}
+
+/* Contenedor de la contraseña para poner el ojito a la derecha */
+.pass-wrap {
+    position: relative;
+}
+
+.pass-wrap input {
+    padding-right: 30px; /* Deja espacio para que el texto no choque con el ojito */
+}
+
+/* Ícono del ojito */
+.toggle-pass {
+    position: absolute; /* Lo posiciona dentro de .pass-wrap */
+    right: 4px; /* Pegado a la derecha */
+    top: 50%; /* Centrado verticalmente */
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #777;
+    font-size: 14px;
+}
+
+.toggle-pass:hover {
+    color: black;
+}
+
+/* Botón principal negro */
+.auth-btn {
+    width: 100%;
+    padding: 13px;
+    background: black;
+    color: white;
+    border: none;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 17px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: opacity 0.2s;
+}
+
+.auth-btn:hover {
+    opacity: 0.85;
+}
+
+/* Mensajes de error o éxito debajo del botón */
+.auth-msg {
+    margin-top: 14px;
+    font-size: 12px;
+    text-align: center;
+    min-height: 18px;
+}
+
+.auth-msg.error {
+    color: #b91c1c; /* Rojo oscuro para errores */
+}
+
+.auth-msg.ok {
+    color: #15803d; /* Verde para confirmaciones */
+}
+
+/* Vista cuando el usuario ya inició sesión */
+.logged-box {
+    text-align: center;
+    padding: 15px 0;
+}
+
+.logged-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.logged-box h2 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 26px;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+}
+
+.logged-box p {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 24px;
+}
+
+.auth-link-btn {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+}
+
+.logout-btn {
+    margin-top: 14px;
+    background: none;
+    border: none;
+    color: #666;
+    font-family: "Federo", sans-serif;
+    font-size: 13px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    color: black;
+}

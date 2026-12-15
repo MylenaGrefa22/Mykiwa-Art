@@ -1,0 +1,296 @@
+/* ========================
+   PÁGINA OLEO.HTML
+======================== */
+.oleo-page {
+    padding: 130px 40px 80px;
+    max-width: 1550px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 40px;
+    font-family: "Federo", sans-serif;
+}
+
+/* BARRA LATERAL DE FILTROS */
+.filter-title {
+    font-size: 22px;
+    font-weight: 300;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px;
+}
+
+.filter-group {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+}
+
+.filter-toggle {
+    width: 100%;
+    background: none;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    font-family: "Federo", sans-serif;
+    font-size: 13px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    padding: 8px 0;
+}
+
+.filter-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 12px;
+    font-size: 12px;
+    color: #333;
+}
+
+.filter-options.hidden {
+    display: none;
+}
+
+.filter-options label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+/* CUADRÍCULA DE CUADROS */
+.oleo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px 25px;
+}
+
+.oleo-card {
+    text-decoration: none;
+    color: inherit;
+    text-align: center;
+    display: block;
+    /* Estado inicial para que aparezcan al deslizar */
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.oleo-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.oleo-img-box {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background: #f3f3f3;
+    overflow: hidden;
+}
+
+.oleo-img-box img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.4s ease;
+}
+
+.oleo-img-box .img-hover {
+    opacity: 0;
+}
+
+.oleo-card:hover .oleo-img-box .img-default {
+    opacity: 0;
+}
+
+.oleo-card:hover .oleo-img-box .img-hover {
+    opacity: 1;
+}
+
+.oleo-badge-new {
+    display: inline-block;
+    background: black;
+    color: white;
+    font-size: 10px;
+    padding: 4px 10px;
+    margin-top: 12px;
+    letter-spacing: 1px;
+}
+
+.oleo-card-title {
+    margin-top: 14px;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.oleo-card-line {
+    width: 18px;
+    height: 1px;
+    background: #333;
+    margin: 8px auto;
+}
+
+.oleo-card-price {
+    font-size: 12px;
+    color: #333;
+}
+
+.oleo-card-price.agotado {
+    font-size: 11px;
+    color: #777;
+    letter-spacing: 1px;
+}
+
+/* ========================
+   PÁGINA OLEO-DETALLE.HTML
+======================== */
+.oleo-detail-page {
+    padding: 130px 40px 80px;
+    max-width: 1050px;
+    margin: 0 auto;
+    font-family: "Federo", sans-serif;
+}
+
+.oleo-detail-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 50px;
+    align-items: start;
+}
+
+.oleo-main-img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background: #f3f3f3;
+    overflow: hidden;
+}
+
+.oleo-main-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.oleo-thumbs {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.oleo-thumbs img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 1px solid transparent;
+    opacity: 0.7;
+}
+
+.oleo-thumbs img.active,
+.oleo-thumbs img:hover {
+    border-color: black;
+    opacity: 1;
+}
+
+.oleo-specs {
+    margin-top: 20px;
+    font-size: 12px;
+    line-height: 1.8;
+    color: #333;
+}
+
+.oleo-detail-title {
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.oleo-detail-price {
+    font-size: 20px;
+    margin-bottom: 24px;
+}
+
+.oleo-action-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    font-family: "Federo", sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.oleo-action-btn.available {
+    background: black;
+    color: white;
+    cursor: pointer;
+}
+
+.oleo-action-btn.out-of-stock {
+    background: #a3a3a3;
+    color: white;
+    cursor: not-allowed;
+}
+
+.oleo-accordion {
+    border-bottom: 1px solid #ddd;
+}
+
+.oleo-acc-btn {
+    width: 100%;
+    padding: 16px 0;
+    background: none;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    font-family: "Federo", sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.oleo-acc-panel {
+    display: none;
+    padding-bottom: 16px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.oleo-acc-panel.open {
+    display: block;
+}
+
+/* ========================
+   RESPONSIVE MÓVIL
+======================== */
+@media (max-width: 1000px) {
+    .oleo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .oleo-page {
+        padding: 160px 20px 60px;
+        grid-template-columns: 1fr;
+    }
+    .oleo-detail-page {
+        padding: 160px 20px 60px;
+    }
+    .oleo-detail-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .oleo-grid {
+        grid-template-columns: 1fr;
+    }
+}

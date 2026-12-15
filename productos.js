@@ -289,3 +289,21 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 });
+
+const contactForm = document.getElementById("printsContactForm");
+    if (contactForm) {
+        contactForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            alert("¡Mensaje enviado! Gracias por escribir a MyKiwa.");
+            contactForm.reset();
+        });
+    }
+
+    const footerForm = document.getElementById("printsFooterNewsletter");
+    if (footerForm) {
+        footerForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+            alert("¡Gracias por suscribirte a MyKiwa!");
+            footerForm.reset();
+        });
+    }

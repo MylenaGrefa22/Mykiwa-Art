@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obra de Autoría | MyKiwa</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:wght@300;400&family=Federo&family=Lovers+Quarrel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styleprincipal.css">
+    <link rel="stylesheet" href="autoria.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">MyKiwa</div>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="prints.html">Shop</a></li>
+                <li><a href="index.html#artista">About</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+                <li><a href="#">Colaboraciones</a></li>
+                <li><a href="#">Mylena</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <i class="fas fa-user"></i>
+            <a href="login.html" class="login-link">Ingresar</a>
+            <i class="fas fa-shopping-cart"></i>
+        </div>
+    </header>
+
+    <main class="autoria-detail-page">
+        <div class="autoria-detail-layout">
+            <!-- Izquierda: foto grande, miniaturas y viñetas -->
+            <div class="autoria-gallery">
+                <div class="autoria-main-img">
+                    <img id="autoriaMainImage" src="" alt="Obra de autoría">
+                </div>
+
+                <div class="autoria-thumbs" id="autoriaThumbs"></div>
+
+                <ul class="autoria-guarantees">
+                    <li>Pago seguro y verificado.</li>
+                    <li>Obra original pintada a mano por Mylena Grefa con materiales de alta calidad.</li>
+                    <li>Cada pedido se prepara de forma personal y cuidadosa.</li>
+                    <li>¿Dudas? Escríbenos a tuemail@email.com</li>
+                </ul>
+            </div>
+
+            <!-- Derecha: precio, tamaño, cantidad, botón y DETAILS -->
+            <div class="autoria-info">
+                <p class="autoria-detail-price" id="autoriaPrice">Desde $64.00</p>
+
+                <label for="autoriaSize" class="autoria-label">Tamaño en centímetros*</label>
+                <select id="autoriaSize" class="autoria-select">
+                    <option value="">Seleccionar</option>
+                    <option value="64">30 x 40 cm - $64.00</option>
+                    <option value="90">50 x 70 cm - $90.00</option>
+                    <option value="120">70 x 100 cm - $120.00</option>
+                </select>
+
+                <label class="autoria-label">Quantity *</label>
+                <div class="autoria-qty-box">
+                    <button type="button" id="autoriaMinus">-</button>
+                    <input type="number" id="autoriaQty" value="1" min="1" readonly>
+                    <button type="button" id="autoriaPlus">+</button>
+                </div>
+
+                <button type="button" class="autoria-btn-cart" id="autoriaAddCart">Add to cart</button>
+
+                <div class="autoria-accordion">
+                    <button type="button" class="autoria-acc-btn" id="autoriaDetailsBtn">
+                        <span>DETAILS</span>
+                        <span id="autoriaAccIcon">+</span>
+                    </button>
+                    <div class="autoria-acc-body" id="autoriaDetailsBody">
+                        <p id="autoriaDescription"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+<!-- PRODUCTOS RELACIONADOS -->
+    <section class="related-section">
+        <h2 class="related-title">Related Products</h2>
+
+        <div class="related-wrapper">
+            <button type="button" class="related-arrow" id="relatedPrev">&#10094;</button>
+            <div class="related-grid" id="relatedGrid"></div>
+            <button type="button" class="related-arrow" id="relatedNext">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <!-- Izquierda: Caja de suscripción -->
+            <form class="footer-newsletter-box" id="footerNewsletter">
+                <label for="footerEmail">Email</label>
+                <input type="email" id="footerEmail" required>
+
+                <label class="footer-check">
+                    <input type="checkbox" required>
+                    <span>Sí, suscríbeme a tu boletín.</span>
+                </label>
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <!-- Derecha: 3 columnas -->
+            <div class="footer-columns">
+                <div>
+                    <h4>MAIN</h4>
+                    <a href="index.html">Home</a>
+                    <a href="index.html#artista">About</a>
+                    <a href="#">Colaboraciones</a>
+                    <a href="#">Política de devolución</a>
+                    <a href="#">Privacidad</a>
+                </div>
+
+                <div>
+                    <h4>SHOP</h4>
+                    <a href="oleo.html">Óleo</a>
+                    <a href="prints.html">Impresiones</a>
+                    <a href="autoria.html">Autoría</a>
+                </div>
+
+                <div>
+                    <h4>CONTACT</h4>
+                    <p>+593 99 999 9999</p>
+                    <p>tuemail@email.com</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="autoria.js"></script>
+</body>
+</html>

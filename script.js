@@ -121,30 +121,47 @@ followLeft.addEventListener("click", () => {
 });
 
 
+
+
+
 /* =======================
-   MODAL
+   MODAL ESTILO INSTAGRAM
 ======================= */
 
 const modal = document.getElementById("followModal");
 const closeBtn = document.querySelector(".close");
-const modalTitle = document.getElementById("modalTitle");
+const modalImg = document.getElementById("modalImg");
 const modalText = document.getElementById("modalText");
-const modalImg1 = document.getElementById("modalImg1");
-const modalImg2 = document.getElementById("modalImg2");
+const modalDate = document.getElementById("modalDate");
+const modalNextBtn = document.getElementById("modalNextBtn");
 
-//  IMPORTANTE: usar delegación porque hay clones
-followSlider.addEventListener("click", function(e){
+let currentFollowIndex = 0;
 
-    const item = e.target.closest(".follow-item");
-    if(!item) return;
+function abrirModalDesdeItem(item) {
+    const items = Array.from(followSlider.querySelectorAll(".follow-item"));
+    currentFollowIndex = items.indexOf(item);
 
-    modalTitle.textContent = item.dataset.title || "Colección";
-    modalText.textContent = item.dataset.text || "Descripción de la colección";
-    modalImg1.src = item.dataset.img1 || "css/imagen13.jpg";
-    modalImg2.src = item.dataset.img2 || "css/imagen11.jpg";
+    const imgDeTarjeta = item.querySelector("img");
+    modalImg.src = item.dataset.img || (imgDeTarjeta ? imgDeTarjeta.src : "");
+    modalText.textContent = item.dataset.text || "Colección Amazónica — MyKiwa";
+    modalDate.textContent = item.dataset.date || "Diciembre 2026";
 
     modal.style.display = "flex";
+}
+
+followSlider.addEventListener("click", function(e) {
+    const item = e.target.closest(".follow-item");
+    if (!item) return;
+    abrirModalDesdeItem(item);
 });
+
+if (modalNextBtn) {
+    modalNextBtn.addEventListener("click", () => {
+        const items = Array.from(followSlider.querySelectorAll(".follow-item"));
+        const siguiente = (currentFollowIndex + 1) % items.length;
+        abrirModalDesdeItem(items[siguiente]);
+    });
+}
 
 closeBtn.addEventListener("click", () => {
     modal.style.display = "none";
@@ -155,4 +172,33 @@ window.addEventListener("click", (e) => {
         modal.style.display = "none";
     }
 });
+
+
+
+/* =======================
+   FORMULARIO DE CONTACTO (PRUEBA LOCAL)
+======================= */
+
+// Busca el formulario de contacto en index.html
+const contactForm = document.querySelector(".contact-form");
+
+// Si el formulario existe en esta página...
+if (contactForm) {
+    // Escucha cuando el usuario hace clic en el botón ENVIAR
+    contactForm.addEventListener("submit", (e) => {
+        e.preventDefault(); // Evita que la página se recargue y se pierda todo
+
+        // Toma el nombre que escribió la persona para saludarla
+        const campoNombre = contactForm.querySelector('input[type="text"]');
+        const nombre = campoNombre ? campoNombre.value : "";
+
+        // Muestra una ventana de confirmación
+        alert(`¡Gracias ${nombre}! Tu mensaje fue enviado a MyKiwa.`);
+
+        // Limpia todos los campos del formulario
+        contactForm.reset();
+    });
+}
+
+
 });

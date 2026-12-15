@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto | MyKiwa</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:wght@300;400&family=Federo&family=Lovers+Quarrel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styleprincipal.css">
+    <link rel="stylesheet" href="producto1.css">
+
+
+ <link rel="stylesheet" href="carrito.css"><!-- APARA QUE FUNCIONE EL AGREGAR AL -->
+
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">MyKiwa</div>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="prints.html">Comprar</a></li>
+                <li><a href="index.html#artista">About</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+                <li><a href="#">Colaboraciones</a></li>
+                <li><a href="#">Mylena</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <i class="fas fa-user"></i>
+            <a href="login.html" class="login-link">Ingresar</a>
+            <i class="fas fa-shopping-cart"></i>
+        </div>
+    </header>
+
+    <main class="p1-page">
+        <div class="p1-layout">
+            <!-- Izquierda: foto grande con lupa +, miniaturas y texto -->
+            <div class="p1-gallery">
+                <div class="p1-main-img" id="p1OpenLightbox" title="Haz clic para ampliar">
+                    <img id="p1MainImage" src="" alt="Producto">
+                    <span class="p1-zoom-badge">+</span>
+                </div>
+
+                <div class="p1-thumbs" id="p1Thumbs"></div>
+
+                <ul class="p1-guarantees">
+                    <li>Pago seguro y verificado.</li>
+                    <li>Impresión HD en papel de alta calidad con colores duraderos.</li>
+                    <li>Cada pedido se prepara de forma personal y cuidadosa.</li>
+                    <li>¿Dudas? Escríbenos a tuemail@email.com</li>
+                </ul>
+            </div>
+
+            <!-- Derecha: título, precio, tamaño, cantidad, botón y DETAILS -->
+            <div class="p1-info">
+                <h1 id="p1Title">BODY OF AIR</h1>
+                <p class="p1-price" id="p1Price">Desde $40.00</p>
+
+                <label for="p1Size" class="p1-label">Tamaño (cm) *</label>
+                <select id="p1Size" class="p1-select">
+                    <option value="">Seleccionar</option>
+                    <option value="40">30 x 40 cm - $40.00</option>
+                    <option value="64">50 x 70 cm - $64.00</option>
+                    <option value="95">70 x 100 cm - $95.00</option>
+                </select>
+
+                <label class="p1-label">Quantity *</label>
+                <div class="p1-qty-box">
+                    <button type="button" id="p1Minus">-</button>
+                    <input type="number" id="p1Qty" value="1" min="1" readonly>
+                    <button type="button" id="p1Plus">+</button>
+                </div>
+
+                <button type="button" class="p1-btn-cart">Add to cart</button>
+
+                <div class="p1-accordion">
+                    <button type="button" class="p1-acc-btn" id="p1DetailsBtn">
+                        <span>DETALLES</span>
+                        <span id="p1AccIcon">+</span>
+                    </button>
+                    <div class="p1-acc-body" id="p1DetailsBody">
+                        <p id="p1Description"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+<!-- PRODUCTOS RELACIONADOS -->
+    <section class="related-section">
+        <h2 class="related-title">Productos Relacionados</h2>
+
+        <div class="related-wrapper">
+            <button type="button" class="related-arrow" id="p1RelPrev">&#10094;</button>
+            <div class="related-grid" id="p1RelatedGrid"></div>
+            <button type="button" class="related-arrow" id="p1RelNext">&#10095;</button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <form class="footer-newsletter-box" id="p1FooterNewsletter">
+                <label for="p1FooterEmail">Email</label>
+                <input type="email" id="p1FooterEmail" required>
+
+                <label class="footer-check">
+                    <input type="checkbox" required>
+                    <span>Sí, suscríbeme a tu boletín.</span>
+                </label>
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <div class="footer-columns">
+                <div>
+                    <h4>MAIN</h4>
+                    <a href="index.html">Inicio</a>
+                    <a href="index.html#artista">About</a>
+                    <a href="#">Colaboraciones</a>
+                    <a href="#">Política de devolución</a>
+                    <a href="#">Privacidad</a>
+                </div>
+
+                <div>
+                    <h4>SHOP</h4>
+                    <a href="oleo.html">Óleo</a>
+                    <a href="prints.html">Impresiones</a>
+                    <a href="autoria.html">Autoría</a>
+                </div>
+
+                <div>
+                    <h4>CONTACT</h4>
+                    <p>+593 99 999 9999</p>
+                    <p>mylenarodriguez@email.com</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+    <!-- VENTANA DE IMAGEN EN GRANDE (LIGHTBOX) -->
+    <div class="lightbox" id="p1Lightbox">
+        <button type="button" class="lightbox-close" id="lbClose">&times;</button>
+        <button type="button" class="lightbox-arrow left" id="lbPrev">&#10094;</button>
+
+        <div class="lightbox-content">
+            <img id="lbImage" src="" alt="Vista ampliada">
+            <div class="lightbox-dots" id="lbDots"></div>
+        </div>
+
+        <button type="button" class="lightbox-arrow right" id="lbNext">&#10095;</button>
+    </div>
+
+    <script src="producto1.js"></script>
+    <script src="carrito.js"></script><!-- APARA QUE FUNCIONE EL AGREGAR AL -->          
+</body>
+</html>
