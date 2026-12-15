@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto | MyKiwa</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:wght@300;400&family=Federo&family=Lovers+Quarrel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styleprincipal.css">
+    <link rel="stylesheet" href="prints.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">MyKiwa</div>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="prints.html">Comprar</a></li>
+                <li><a href="index.html#artista">About</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+                <li><a href="#">Colaboraciones</a></li>
+                <li><a href="#">Mylena</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <i class="fas fa-user"></i>
+            <a href="login.html" class="login-link">Ingresar</a>
+            <i class="fas fa-shopping-cart"></i>
+        </div>
+    </header>
+
+    <main class="product-page">
+        <!-- Barra superior: ruta y Prev / Next -->
+        <div class="product-topbar">
+            <div class="breadcrumb">
+                <a href="index.html">Inicio</a> /
+                <a href="prints.html">Impresiones</a> /
+                <span id="breadcrumbTitle">Producto</span>
+            </div>
+            <div class="prev-next">
+                <a href="#" id="prevLink">&lsaquo; Prev</a>
+                <span>|</span>
+                <a href="#" id="nextLink">Next &rsaquo;</a>
+            </div>
+        </div>
+
+        <div class="product-detail-layout">
+            <!-- Columna izquierda: imagen principal, miniaturas y notas -->
+            <div class="product-gallery">
+                <div class="main-image-wrap">
+                    <img id="mainImage" src="" alt="Obra">
+                </div>
+
+                <div class="thumbnails" id="thumbnailsContainer"></div>
+
+                <ul class="product-guarantees">
+                    <li>Pago seguro y verificado.</li>
+                    <li>Cada impresión de MyKiwa se realiza en alta definición sobre papel de museo de alta calidad.</li>
+                    <li>Cada pedido se prepara de forma personal y cuidadosa.</li>
+                    <li>¿Dudas? Escríbenos a tuemail@email.com</li>
+                </ul>
+            </div>
+
+            <!-- Columna derecha: título, precio, tamaño, cantidad, botón y detalles -->
+            <div class="product-info">
+                <h1 id="productTitle">Nombre del producto</h1>
+                <p class="detail-price" id="productPrice">Desde $40.00</p>
+
+                <label for="sizeSelect" class="field-label">Tamaño (cm) *</label>
+                <select id="sizeSelect" class="size-select">
+                    <option value="">Select</option>
+                    <option value="40">30 x 40 cm - $40.00</option>
+                    <option value="64">50 x 70 cm - $64.00</option>
+                    <option value="95">70 x 100 cm - $95.00</option>
+                </select>
+
+                <label class="field-label">Quantity *</label>
+                <div class="quantity-box">
+                    <button type="button" id="qtyMinus">-</button>
+                    <input type="number" id="qtyInput" value="1" min="1" readonly>
+                    <button type="button" id="qtyPlus">+</button>
+                </div>
+
+                <button type="button" class="btn-add-cart" id="addToCartBtn">Add to cart</button>
+
+                <div class="details-accordion">
+                    <button type="button" class="accordion-toggle" id="detailsToggle">
+                        <span>DETALLES</span>
+                        <span id="accordionIcon">+</span>
+                    </button>
+                    <div class="accordion-body" id="detailsBody">
+                        <p id="productDescription">Impresión artística de edición abierta sobre papel algodón mate de 300 g/m². No incluye marco.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="productos.js"></script>
+</body>
+</html>
