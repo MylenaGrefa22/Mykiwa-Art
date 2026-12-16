@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colaboración | MyKiwa</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:wght@300;400&family=Federo&family=Lovers+Quarrel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="styleprincipal.css">
+    <link rel="stylesheet" href="carrito.css">
+    <link rel="stylesheet" href="colaboraciones.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">MyKiwa</div>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="producto1.html">Comprar</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+                <li><a href="colaboraciones.html">Colaboraciones</a></li>
+                <li><a href="#">Mylena</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <i class="fas fa-user"></i>
+            <a href="login.html" class="login-link">Ingresar</a>
+            <i class="fas fa-shopping-cart"></i>
+        </div>
+    </header>
+
+    <!-- CAJA CENTRADA DE LA COLABORACIÓN -->
+    <main class="colab-detail-page">
+        <article class="colab-detail-card">
+            <h1 id="colabTitle">COLABORACIÓN</h1>
+            <p id="colabDesc">Descripción de la colaboración.</p>
+
+            <!-- Cuadrícula de fotos 3 columnas -->
+            <div class="colab-detail-grid" id="colabDetailGrid"></div>
+            <!-- Foto grande o video destacado (opcional) -->
+            <div class="colab-featured hidden" id="colabFeatured"></div>
+        </article>
+    </main>
+
+    <!-- VISOR PARA AMPLIAR CADA FOTO -->
+    <div class="colab-lightbox" id="colabLightbox">
+        <button type="button" class="colab-lb-close" id="colabLbClose">&times;</button>
+        <button type="button" class="colab-lb-arrow left" id="colabLbPrev">&#10094;</button>
+        <img id="colabLbImg" src="" alt="Vista ampliada">
+        <button type="button" class="colab-lb-arrow right" id="colabLbNext">&#10095;</button>
+    </div>
+
+    <script src="colaboraciones.js"></script>
+    <script src="carrito.js"></script>
+</body>
+</html>

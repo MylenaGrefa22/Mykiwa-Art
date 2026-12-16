@@ -1,0 +1,109 @@
+/* Contenedor principal: deja espacio arriba para el menú fijo */
+.about-page {
+    padding-top: 85px;
+    font-family: "Federo", sans-serif;
+}
+
+/* Cada bloque dividido exactamente en 2 mitades iguales (50% y 50%) */
+.about-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dos columnas del mismo ancho */
+    min-height: 750px; /* Altura amplia para que luzcan las fotos */
+}
+
+/* Contenedor de las fotos grandes */
+.about-photo {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.about-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Cubre todo el espacio sin deformarse */
+    display: block;
+}
+
+/* Columna derecha del primer bloque (Biografía sobre fondo blanco) */
+.about-bio {
+    background: #ffffff;
+    padding: 80px 90px; /* Mucho aire alrededor del texto */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centra el texto verticalmente */
+}
+
+.about-bio h1 {
+    font-family: "Federo", sans-serif;
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+    font-weight: 400;
+}
+
+.about-bio p {
+    font-size: 14px;
+    line-height: 1.9; /* Espacio cómodo entre renglones */
+    color: #444;
+    margin-bottom: 18px;
+    max-width: 520px; /* Evita que las líneas sean demasiado largas */
+}
+
+/* Columna izquierda del segundo bloque (Publicaciones sobre fondo gris suave) */
+.about-published {
+    background: #efefef;
+    padding: 80px 100px;
+}
+
+.about-published h2 {
+    font-family: "Federo", sans-serif;
+    font-size: 15px;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+    font-weight: 400;
+}
+
+/* Lista de enlaces subrayados */
+.published-list {
+    list-style: none; /* Quita los puntitos de la lista */
+}
+
+.published-list li {
+    margin-bottom: 8px;
+}
+
+.published-list a {
+    color: #333;
+    font-size: 13px;
+    line-height: 1.8;
+    text-decoration: underline; /* Subrayado elegante como en tu captura */
+    transition: opacity 0.2s;
+}
+
+.published-list a:hover {
+    opacity: 0.6;
+}
+
+/* ========================
+   VISTA MÓVIL
+======================== */
+@media (max-width: 900px) {
+    .about-page {
+        padding-top: 140px;
+    }
+
+    .about-split {
+        grid-template-columns: 1fr; /* En celular pone una columna debajo de la otra */
+        min-height: auto;
+    }
+
+    .about-photo {
+        height: 450px;
+    }
+
+    .about-bio,
+    .about-published {
+        padding: 50px 25px;
+    }
+}
